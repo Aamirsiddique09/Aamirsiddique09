@@ -1,6 +1,6 @@
 <!-- Banner: using capsule-render (no image upload needed). Replace with your own cover if you prefer:
      <img src="https://raw.githubusercontent.com/Aamirsiddique09/Aamirsiddique09/main/Aamirsiddique.png" width="100%" alt="Aamir Siddique cover"> -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Aamir%20Siddique&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Dart%20Developer&descAlignY=58&descSize=22" alt="Aamir Siddique banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Aamir%20Siddique&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Dart%20Developer&descAlignY=58&descSize=22" alt="Aamir Siddique cove" />
 
 <h3 align="center">📱 Building cross-platform mobile apps with Flutter &amp; Dart</h3>
 
